@@ -1,0 +1,12 @@
+[
+  { "stage": "catalog", "click": "#nav-catalog", "items": ["coral", "cobalt", "sage"] },
+  { "click": "#add-coral" },
+  { "click": "#add-cobalt" },
+  { "click": "#add-sage" },
+  { "stage": "cart", "click": "#nav-cart", "items": ["coral", "cobalt", "sage"] },
+  { "click": "#cart-lines [data-id=\"coral\"] [data-act=\"inc\"]", "items": ["coral", "cobalt", "sage"] },
+  { "click": "#cart-lines [data-id=\"cobalt\"] [data-act=\"remove\"]", "items": ["coral", "sage"] },
+  { "click": "#try-cobalt", "items": ["cobalt"] },
+  { "click": "#clear-cart" },
+  { "click": "#clear-cart", "wait": "#cart-empty" }
+]

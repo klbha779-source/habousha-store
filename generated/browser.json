@@ -1,0 +1,46 @@
+{
+  "build": "e19bde9cb725052d",
+  "triangles": 41704,
+  "checks": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "stages": [
+        "catalog",
+        "step",
+        "step",
+        "step",
+        "cart",
+        "step",
+        "step",
+        "step",
+        "step",
+        "step"
+      ],
+      "draws": 20,
+      "hero": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "stages": [
+        "catalog",
+        "step",
+        "step",
+        "step",
+        "cart",
+        "step",
+        "step",
+        "step",
+        "step",
+        "step"
+      ],
+      "draws": 20,
+      "hero": true
+    }
+  ]
+}

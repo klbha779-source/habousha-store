@@ -1,0 +1,77 @@
+{
+  "input": "product.cpp",
+  "compiler": "c++",
+  "build": "e19bde9cb725052d",
+  "parts": [
+    "bud-left-mic",
+    "bud-left-rim",
+    "bud-left-shell",
+    "bud-left-stem",
+    "bud-left-tip",
+    "bud-right-mic",
+    "bud-right-rim",
+    "bud-right-shell",
+    "bud-right-stem",
+    "bud-right-tip",
+    "case-basin",
+    "case-lid",
+    "case-lip",
+    "case-seam",
+    "case-shell",
+    "charge-light",
+    "hinge",
+    "lid-inner",
+    "well-left",
+    "well-right"
+  ],
+  "vertices": 22278,
+  "triangles": 41704,
+  "assets": {
+    "hero.png": {
+      "sha256": "a0ab44d5222d9c367d6fa9873bad5b8437c1f793c2e95e6df7b25baec661c93a",
+      "size": [
+        1000,
+        900
+      ],
+      "view": "hero",
+      "renderer": "engine/render.cpp"
+    },
+    "coral.png": {
+      "sha256": "bb4370b62fbcae05abcd88c9128dba6538bf36e5ddf0abb50dc84e183e759220",
+      "size": [
+        680,
+        680
+      ],
+      "view": "coral",
+      "renderer": "engine/render.cpp"
+    },
+    "cobalt.png": {
+      "sha256": "83fdc87a65f61d1b1b9dce153db75681c1e0a7711d8a8cfc8a2dc8c2c52791f2",
+      "size": [
+        680,
+        680
+      ],
+      "view": "cobalt",
+      "renderer": "engine/render.cpp"
+    },
+    "sage.png": {
+      "sha256": "77799fe53c221f36511ef4f2969fb450a78be0865c2f05c72e5ad4e141fc1a62",
+      "size": [
+        680,
+        680
+      ],
+      "view": "sage",
+      "renderer": "engine/render.cpp"
+    }
+  },
+  "sources": {
+    "product.cpp": "6efbf667c03595a5d7f31df17751610140dfee5a0c7d2dbafb8f5c94a27b8766",
+    "views.json": "f67b2478da1ce4cac9dc8fbe24aadca36ccaf1a7547871f531ba0ab5243ad619",
+    "engine/saql.hpp": "0e18632faed10cb616bcc9dc56677389da4a07ba1da514247ea658ea8d118675",
+    "engine/render.cpp": "e349e1431e454fe35f215b537c4d1388ebcdc20ff863dbae7872edc792c05166",
+    "engine/viewer.js": "082bd03a0445561e3f21a219d0f9ecd17b0a31ea6d5b1d8f75dc24695e29ae49",
+    "native.py": "9af12500b053729b7ce5340bdb24011b9900c8768e6574a23ac7de53fc73a80f",
+    "build.py": "37249b6d17c1eef59f94e9dc3c1427c075b2a3a35f979c281bf9258f0a16a03f",
+    "generated/scene.js": "4f58fc3c2c977d106a092d46828c81d80c56e536889551bbc8d51c49b65a3ca8"
+  }
+}

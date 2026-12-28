@@ -1,0 +1,58 @@
+{
+  "hero": {
+    "size": [
+      1000,
+      900
+    ],
+    "distance": 2.55,
+    "yaw": -0.32,
+    "pitch": 0.14,
+    "progress": 1,
+    "colors": {
+      "case-shell": "#e9b9ab",
+      "case-lid": "#f0d5c8"
+    }
+  },
+  "coral": {
+    "size": [
+      680,
+      680
+    ],
+    "distance": 3.7,
+    "yaw": -0.32,
+    "pitch": 0.08,
+    "progress": 1,
+    "colors": {
+      "case-shell": "#e9b9ab",
+      "case-lid": "#f0d5c8"
+    }
+  },
+  "cobalt": {
+    "size": [
+      680,
+      680
+    ],
+    "distance": 3.7,
+    "yaw": -0.32,
+    "pitch": 0.08,
+    "progress": 1,
+    "colors": {
+      "case-shell": "#9fb9d2",
+      "case-lid": "#d9e1ea"
+    }
+  },
+  "sage": {
+    "size": [
+      680,
+      680
+    ],
+    "distance": 3.7,
+    "yaw": -0.32,
+    "pitch": 0.08,
+    "progress": 1,
+    "colors": {
+      "case-shell": "#b5c9b9",
+      "case-lid": "#dce8dc"
+    }
+  }
+}
